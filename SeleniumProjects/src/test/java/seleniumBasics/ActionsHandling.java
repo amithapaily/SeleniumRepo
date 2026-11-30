@@ -58,6 +58,7 @@ public class ActionsHandling extends Base
 		robot.keyPress(KeyEvent.VK_T);
 		robot.keyRelease(KeyEvent.VK_CONTROL);
 		robot.keyRelease(KeyEvent.VK_T);
+		System.out.println("New tab is opened");
 		
 	}
 	

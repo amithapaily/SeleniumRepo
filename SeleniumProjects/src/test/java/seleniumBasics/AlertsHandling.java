@@ -12,7 +12,8 @@ public class AlertsHandling extends Base
 		AlertsHandling ah=new AlertsHandling();
 		ah.initializeBrowser();
 //		ah.verifySimpleAlert();
-		ah.verifyConfirmAlert();
+//		ah.verifyConfirmAlert();
+		ah.verifyPromptAlert();
 //		ah.closeBrowser();
 	}
 	public void verifySimpleAlert()
@@ -30,6 +31,15 @@ public class AlertsHandling extends Base
 		confirmAlertButton.click();
 		Alert alert=driver.switchTo().alert();
 		alert.dismiss();
+	}
+	public void verifyPromptAlert()
+	{
+		driver.navigate().to("https://demoqa.com/alerts");
+		WebElement promptAlertButton=driver.findElement(By.id("promtButton"));
+		promptAlertButton.click();
+		Alert alert=driver.switchTo().alert();
+		alert.sendKeys("Hello");
+		alert.accept();
 	}
 
 }
