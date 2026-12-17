@@ -1,17 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-02T23:57:44 EST" name="Default suite" finished-at="2026-12-02T23:57:44 EST" duration-ms="75">
+  <suite started-at="2026-12-08T21:07:50 EST" name="Default suite" finished-at="2026-12-08T21:08:03 EST" duration-ms="12755">
     <groups>
     </groups>
-    <test started-at="2026-12-02T23:57:44 EST" name="Default test" finished-at="2026-12-02T23:57:44 EST" duration-ms="75">
-      <class name="seleniumBasics.TestNGAnnotations">
-        <test-method signature="sampleMethod()[pri:0, instance:seleniumBasics.TestNGAnnotations@31c88ec8]" started-at="2026-12-02T23:57:44 EST" name="sampleMethod" finished-at="2026-12-02T23:57:44 EST" duration-ms="9" status="PASS">
+    <test started-at="2026-12-08T21:07:50 EST" name="Default test" finished-at="2026-12-08T21:08:03 EST" duration-ms="12755">
+      <class name="testScripts.LoginTest">
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:07:50 EST" name="initializeBrowser" finished-at="2026-12-08T21:07:54 EST" duration-ms="3293" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- sampleMethod -->
-      </class> <!-- seleniumBasics.TestNGAnnotations -->
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithInvalidCredentials()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:07:54 EST" name="verifyUserLoginWithInvalidCredentials" finished-at="2026-12-08T21:07:55 EST" duration-ms="1120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:07:55 EST" name="closeBrowser" finished-at="2026-12-08T21:07:55 EST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:07:55 EST" name="initializeBrowser" finished-at="2026-12-08T21:07:57 EST" duration-ms="2253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithInvalidUsernameAndValidPassword()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:07:57 EST" name="verifyUserLoginWithInvalidUsernameAndValidPassword" finished-at="2026-12-08T21:07:57 EST" duration-ms="328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithInvalidUsernameAndValidPassword -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:07:57 EST" name="closeBrowser" finished-at="2026-12-08T21:07:57 EST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:07:57 EST" name="initializeBrowser" finished-at="2026-12-08T21:08:00 EST" duration-ms="2498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithValidCredentials()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:08:00 EST" name="verifyUserLoginWithValidCredentials" finished-at="2026-12-08T21:08:00 EST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithValidCredentials -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:08:00 EST" name="closeBrowser" finished-at="2026-12-08T21:08:00 EST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initializeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:08:00 EST" name="initializeBrowser" finished-at="2026-12-08T21:08:03 EST" duration-ms="2619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeBrowser -->
+        <test-method signature="verifyUserLoginWithValidUsernameAndInvalidPassword()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:08:03 EST" name="verifyUserLoginWithValidUsernameAndInvalidPassword" finished-at="2026-12-08T21:08:03 EST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserLoginWithValidUsernameAndInvalidPassword -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testScripts.LoginTest@498d318c]" started-at="2026-12-08T21:08:03 EST" name="closeBrowser" finished-at="2026-12-08T21:08:03 EST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testScripts.LoginTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

@@ -54,11 +54,22 @@ public class ActionsHandling extends Base
 	public void verifyKeyboardActions() throws AWTException
 	{
 		Robot robot=new Robot();//keyboard actions can be performed using Robot class
-		robot.keyPress(KeyEvent.VK_CONTROL);
-		robot.keyPress(KeyEvent.VK_T);
-		robot.keyRelease(KeyEvent.VK_CONTROL);
-		robot.keyRelease(KeyEvent.VK_T);
-		System.out.println("New tab is opened");
+		
+		robot.delay(2000);
+
+	    // Press Command
+	    robot.keyPress(KeyEvent.VK_META);
+	    robot.delay(200);
+
+	    // Press T
+	    robot.keyPress(KeyEvent.VK_T);
+	    robot.delay(200);
+
+	    // Release T and Command
+	    robot.keyRelease(KeyEvent.VK_T);
+	    robot.keyRelease(KeyEvent.VK_META);
+
+	    robot.delay(1000);
 		
 	}
 	

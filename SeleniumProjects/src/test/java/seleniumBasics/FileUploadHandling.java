@@ -40,53 +40,49 @@ public class FileUploadHandling extends Base
 	public void verifyFileUploadUsingRobotClass() throws AWTException {
 
 	    driver.navigate().to("https://ilovepdf.com/pdf_to_word");
-
 	    WebElement chooseFile = driver.findElement(By.id("pickfiles"));
-
 	    chooseFile.click();
-
-    Robot r = new Robot();
-
-	    r.setAutoDelay(500);
-
-	 // Wait for file chooser
-	    r.delay(2000);
-
-	 // Open Go to Folder
-	    r.keyPress(KeyEvent.VK_META);
-	    r.keyPress(KeyEvent.VK_SHIFT);
-	    r.keyPress(KeyEvent.VK_G);
-
-	    r.keyRelease(KeyEvent.VK_G);
-	    r.keyRelease(KeyEvent.VK_SHIFT);
-	    r.keyRelease(KeyEvent.VK_META);
-
-	    r.delay(1500);
-
 	    // Copy complete file path
 	    String filePath = "/Users/noelabraham/git/SeleniumRepo/SeleniumProjects/src/test/resources/SamplePdf.pdf";
-
 	    StringSelection selection = new StringSelection(filePath);
+	    Toolkit.getDefaultToolkit().getSystemClipboard().setContents(selection, null);// Copy the file path to the clipboard
 
-	    Toolkit.getDefaultToolkit()
-	           .getSystemClipboard()
-	           .setContents(selection, null);
+	    Thread robotThread = new Thread(() -> {
+	        try {
+	            Robot r = new Robot();
+	            r.setAutoDelay(300);
+	            r.delay(2500); // wait for Finder dialog to appear
 
-	    r.delay(1000);
+	            Toolkit.getDefaultToolkit().getSystemClipboard()
+	                   .setContents(new StringSelection(filePath), null);
 
-	    // Paste path
-	    r.keyPress(KeyEvent.VK_META);
-	    r.keyPress(KeyEvent.VK_V);
-	    r.keyRelease(KeyEvent.VK_V);
-	    r.keyRelease(KeyEvent.VK_META);
+	            // Cmd+Shift+G
+	            r.keyPress(KeyEvent.VK_META);
+	            r.keyPress(KeyEvent.VK_SHIFT);
+	            r.keyPress(KeyEvent.VK_G);
+	            r.keyRelease(KeyEvent.VK_G);
+	            r.keyRelease(KeyEvent.VK_SHIFT);
+	            r.keyRelease(KeyEvent.VK_META);
+	            r.delay(1500);
 
-	    r.delay(1500);
+	            // Cmd+V
+	            r.keyPress(KeyEvent.VK_META);
+	            r.keyPress(KeyEvent.VK_V);
+	            r.keyRelease(KeyEvent.VK_V);
+	            r.keyRelease(KeyEvent.VK_META);
+	            r.delay(1000);
 
-	    // Press Enter
-	    r.keyPress(KeyEvent.VK_ENTER);
-	    r.keyRelease(KeyEvent.VK_ENTER);
-
-	    r.delay(2000);
+	            // Enter, Enter
+	            r.keyPress(KeyEvent.VK_ENTER);
+	            r.keyRelease(KeyEvent.VK_ENTER);
+	            r.delay(1500);
+	            r.keyPress(KeyEvent.VK_ENTER);
+	            r.keyRelease(KeyEvent.VK_ENTER);
+	        } catch (Exception e) {
+	            e.printStackTrace();
+	        }
+	    });
+	    robotThread.start();
 
 	}
 }
