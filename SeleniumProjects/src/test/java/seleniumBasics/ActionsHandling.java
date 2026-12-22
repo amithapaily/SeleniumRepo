@@ -1,11 +1,12 @@
 package seleniumBasics;
 
-import java.awt.AWTException;
-import java.awt.Robot;
-import java.awt.event.KeyEvent;
+//import java.awt.AWTException;
+//import java.awt.Robot;
+//import java.awt.event.KeyEvent;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.WindowType;
 import org.openqa.selenium.interactions.Actions;
 
 public class ActionsHandling extends Base
@@ -18,11 +19,7 @@ public class ActionsHandling extends Base
 	//	ah.verifyMouseHover();
 	//	ah.verifyDoubleClick();
 	//	ah.verifyDragAndDrop();
-		try {
-			ah.verifyKeyboardActions();
-		} catch (AWTException e) {
-			e.printStackTrace();
-		}	
+		ah.verifyKeyboardActions();
 	//	ah.closeBrowser();
 	}
 	public void verifyRightClick()
@@ -51,26 +48,9 @@ public class ActionsHandling extends Base
 		Actions act=new Actions(driver);
 		act.dragAndDrop(source, target).build().perform();//to perform drag and drop action
 	}
-	public void verifyKeyboardActions() throws AWTException
+	public void verifyKeyboardActions()
 	{
-		Robot robot=new Robot();//keyboard actions can be performed using Robot class
-		
-		robot.delay(2000);
-
-	    // Press Command
-	    robot.keyPress(KeyEvent.VK_META);
-	    robot.delay(200);
-
-	    // Press T
-	    robot.keyPress(KeyEvent.VK_T);
-	    robot.delay(200);
-
-	    // Release T and Command
-	    robot.keyRelease(KeyEvent.VK_T);
-	    robot.keyRelease(KeyEvent.VK_META);
-
-	    robot.delay(1000);
-		
+		driver.switchTo().newWindow(WindowType.TAB);	
 	}
 	
 
